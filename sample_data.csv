@@ -1,0 +1,6 @@
+company,location,what_they_do,fleet_or_scale,likely_pain_point,public_contact_route,source_urls,checker_status
+Alpha Logistics (fictional),Testville,pallet delivery with its own fleet,20 vehicles,live delivery status,website contact page,https://example.com/alpha,approved
+Beta Courier (fictional),Testville,same-day courier work,8 vans,route visibility,website contact page,https://example.com/beta,dissolved
+Gamma Freight (fictional),Testville,general haulage,15 trucks,empty running,website contact page,,approved
+Delta Haulage (fictional),Testville,regional distribution,30 vehicles,proof of delivery,website contact page,https://example.com/delta,unreachable
+Epsilon Transport (fictional),Testville,contract logistics,12 vehicles,driver scheduling,website contact page,https://example.com/epsilon,approved
